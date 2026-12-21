@@ -1,4 +1,4 @@
-[Fire Alarms wiki](https://github.com/thekimcreates/Fire-Alarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/Fire-Alarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/Fire-Alarms/wiki/Troubleshooting)
+[Fire Alarms wiki](https://github.com/thekimcreates/firealarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/firealarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/firealarms/wiki/Troubleshooting)
 
 # Device catalog
 
@@ -6,7 +6,7 @@ Open the **Fire Alarms** Creative tab. The top row has ceiling signals and the s
 
 | P2RLED-LF · Red wall sounder | PC2WKLED · White outdoor ceiling horn |
 | --- | --- |
-| ![Close-up of the P2RLED-LF with a wide raised grille](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/images/08-p2rled_lf.png) | ![White PC2WKLED showing the deep outdoor back box](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/images/09-pc2wkled.png) |
+| ![Close-up of the P2RLED-LF with a wide raised grille](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/images/08-p2rled_lf.png) | ![White PC2WKLED showing the deep outdoor back box](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/images/09-pc2wkled.png) |
 | The raised grille identifies a 520 Hz wall sounder. | The deeper surface box and gasket identify an outdoor model. |
 
 ## Choose a signal
@@ -22,15 +22,15 @@ Open the **Fire Alarms** Creative tab. The top row has ceiling signals and the s
 | Ceiling | Outdoor horn strobe | Standard | PC2RKLED | PC2WKLED |
 | Ceiling | Strobe | Silent | SCRLED | SCWLED |
 
-All signals flash once per second. Both audible types use the same three-burst rhythm. [Hear the difference](https://github.com/thekimcreates/Fire-Alarms/wiki/Controls) or [see dimensions and sources](https://github.com/thekimcreates/Fire-Alarms/wiki/Development).
+All signals flash once per second. Both audible types use the same three-burst rhythm. [Hear the difference](https://github.com/thekimcreates/firealarms/wiki/Controls) or [see dimensions and sources](https://github.com/thekimcreates/firealarms/wiki/Development).
 
 ## Choose a trigger
 
 | Model | Mount | How it activates |
 | --- | --- | --- |
-| [Notifier NBG-12LX](https://github.com/thekimcreates/Fire-Alarms/wiki/Controls) | Wall | Right-click the red handle to pull it. Right-click a pulled handle to reset. |
-| [Notifier FST-951](https://github.com/thekimcreates/Fire-Alarms/wiki/Detectors) | Ceiling | Heat detector for fire and lava. Suitable for rooms with decorative campfires. |
-| [Notifier FSP-951](https://github.com/thekimcreates/Fire-Alarms/wiki/Detectors) | Ceiling | Photoelectric detector for fire, lava and lit campfires. |
+| [Notifier NBG-12LX](https://github.com/thekimcreates/firealarms/wiki/Controls) | Wall | Right-click the red handle to pull it. Right-click a pulled handle to reset. |
+| [Notifier FST-951](https://github.com/thekimcreates/firealarms/wiki/Detectors) | Ceiling | Heat detector for fire and lava. Suitable for rooms with decorative campfires. |
+| [Notifier FSP-951](https://github.com/thekimcreates/firealarms/wiki/Detectors) | Ceiling | Photoelectric detector for fire, lava and lit campfires. |
 
 Both detectors include their System Sensor B300-6 bases. The detectors and station are silent. Add a horn strobe or sounder strobe to hear the alarm.
 

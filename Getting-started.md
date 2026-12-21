@@ -1,4 +1,4 @@
-[Fire Alarms wiki](https://github.com/thekimcreates/Fire-Alarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/Fire-Alarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/Fire-Alarms/wiki/Troubleshooting)
+[Fire Alarms wiki](https://github.com/thekimcreates/firealarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/firealarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/firealarms/wiki/Troubleshooting)
 
 # Getting started
 
@@ -10,14 +10,14 @@
 | Runtime | Java 21 |
 | Mod loader | [Fabric Loader](https://fabricmc.net/use/installer/) 0.16.14 or newer |
 | Required library | [Fabric API for 1.21.1](https://modrinth.com/mod/fabric-api/version/Lwt6YYHL) |
-| Mod | The JAR in [the latest release](https://github.com/thekimcreates/Fire-Alarms/releases/latest) |
+| Mod | The JAR in [the latest release](https://github.com/thekimcreates/firealarms/releases/latest) |
 
 1. Launch the Fabric profile once and close Minecraft.
 2. Open the profile's game directory. Put Fabric API and one Fire Alarms JAR in its `mods` folder. The source archives and checksum file are for developers and verification.
 3. For multiplayer, repeat on the server and each client with matching releases. Restart the server.
 4. Enter a Creative world and use the arrows at the upper right of the inventory to find **Fire Alarms**. You can also search for `P2RLED`.
 
-![Fire Alarms Creative inventory with 19 devices](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/images/02-fire-alarms-tab.png)
+![Fire Alarms Creative inventory with 19 devices](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/images/02-fire-alarms-tab.png)
 
 ## Build a three-device system
 
@@ -39,7 +39,7 @@ With commands enabled, get the three items directly.
 
 Mount an FSP-951 on the ceiling. Place a lit campfire three blocks below the detector. Watch its lights turn red, then use a shovel on the campfire. If all stations are reset and no other detector is active, the alarms will clear.
 
-[Compare the two detector heads →](https://github.com/thekimcreates/Fire-Alarms/wiki/Detectors)
+[Compare the two detector heads →](https://github.com/thekimcreates/firealarms/wiki/Detectors)
 
 ## Upgrade an existing world
 

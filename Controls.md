@@ -1,10 +1,10 @@
-[Fire Alarms wiki](https://github.com/thekimcreates/Fire-Alarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/Fire-Alarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/Fire-Alarms/wiki/Troubleshooting)
+[Fire Alarms wiki](https://github.com/thekimcreates/firealarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/firealarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/firealarms/wiki/Troubleshooting)
 
 # Controls and signals
 
 | Ready | Pulled |
 | --- | --- |
-| ![Red NBG-12LX with raised handle](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/images/04-fire-alarms-ready.png) | ![NBG-12LX with lowered handle, red indicator and ACTIVATED flag](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/images/05-fire-alarms-pulled.png) |
+| ![Red NBG-12LX with raised handle](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/images/04-fire-alarms-ready.png) | ![NBG-12LX with lowered handle, red indicator and ACTIVATED flag](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/images/05-fire-alarms-pulled.png) |
 | The green light blinks. Right-click the handle to activate the system. | The red light stays on. Right-click the lowered handle to release all pulled stations. |
 
 ## What starts and stops an alarm?
@@ -22,14 +22,14 @@ The same circuit spans every dimension. Signals in unloaded chunks catch up when
 
 ## Why is there a fourth flash?
 
-![Four-second timing diagram showing three half-second horn pulses and four short flashes](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/images/code-3.svg)
+![Four-second timing diagram showing three half-second horn pulses and four short flashes](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/images/code-3.svg)
 
 The horn starts at **0, 1 and 2 seconds**. Each burst lasts half a second. After the third burst, the horn rests for 1.5 seconds. The strobe flashes for two game ticks every second, including the silent fourth beat. The four-second cycle then repeats.
 
 | Output | Best way to recognize it | Listen |
 | --- | --- | --- |
-| Standard Code 3 | Swept high horn tone | [Standard horn · MP3](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/Standard-Code-3.mp3) |
-| Low-frequency Code 3 | Lower 520 Hz square-wave tone | [Low-frequency sounder · MP3](https://raw.githubusercontent.com/thekimcreates/Fire-Alarms/main/wiki/Low-frequency-Code-3.mp3) |
+| Standard Code 3 | Swept high horn tone | [Standard horn · MP3](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/Standard-Code-3.mp3) |
+| Low-frequency Code 3 | Lower 520 Hz square-wave tone | [Low-frequency sounder · MP3](https://raw.githubusercontent.com/thekimcreates/firealarms/main/wiki/Low-frequency-Code-3.mp3) |
 | Strobe only | Flashes in time with both audible models | Silent |
 
 The synthesized audio clips each contain two cycles. Start with low volume. Minecraft's **Music & Sounds → Blocks** slider controls alarm sounds.

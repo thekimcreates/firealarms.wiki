@@ -1,17 +1,17 @@
-[Fire Alarms wiki](https://github.com/thekimcreates/Fire-Alarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/Fire-Alarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/Fire-Alarms/wiki/Troubleshooting)
+[Fire Alarms wiki](https://github.com/thekimcreates/firealarms/wiki) &nbsp; / &nbsp; [Browse devices](https://github.com/thekimcreates/firealarms/wiki/Device-catalog) &nbsp; / &nbsp; [Troubleshooting](https://github.com/thekimcreates/firealarms/wiki/Troubleshooting)
 
 # Troubleshooting
 
 ## The alarms keep sounding
 
 1. **Check the handles.** Right-click any station with a yellow ACTIVATED flag. This releases every pulled handle in the save.
-2. **Check the detectors.** Two steady red lights mean the detector is still reporting a hazard. Check for fire or lava behind walls and under floors. The FSP-951 also responds to lit campfires. [Check the range diagram](https://github.com/thekimcreates/Fire-Alarms/wiki/Detectors).
+2. **Check the detectors.** Two steady red lights mean the detector is still reporting a hazard. Check for fire or lava behind walls and under floors. The FSP-951 also responds to lit campfires. [Check the range diagram](https://github.com/thekimcreates/firealarms/wiki/Detectors).
 3. **Revisit unloaded areas.** A detector in an unloaded chunk remembers its last reading. Return to its area so it can scan again. Check other dimensions too.
 4. **Listen for one remaining horn.** If you started a local test while the system was idle, right-click that unit to end the test.
 
 ## The signal flashes silently
 
-The SRLED, SWLED, SCRLED and SCWLED only flash. Detectors and pull stations are silent too. Mount a P2RLED nearby and right-click it while the rest of the system is idle. Turn up **Music & Sounds → Blocks** gradually. The horn pauses for 1.5 seconds after every third burst. [Compare the sound previews](https://github.com/thekimcreates/Fire-Alarms/wiki/Controls).
+The SRLED, SWLED, SCRLED and SCWLED only flash. Detectors and pull stations are silent too. Mount a P2RLED nearby and right-click it while the rest of the system is idle. Turn up **Music & Sounds → Blocks** gradually. The horn pauses for 1.5 seconds after every third burst. [Compare the sound previews](https://github.com/thekimcreates/firealarms/wiki/Controls).
 
 ## The detector ignores a campfire
 
@@ -19,7 +19,7 @@ Use an FSP-951. The heat detector ignores campfires. Count to the lit block itse
 
 ## A device will not mount
 
-Click a flat side of a full solid block for wall devices, or its underside for ceiling devices. Aim at the supporting block. If that block is broken later, the device drops. [Check the mount for each model](https://github.com/thekimcreates/Fire-Alarms/wiki/Device-catalog).
+Click a flat side of a full solid block for wall devices, or its underside for ceiling devices. Aim at the supporting block. If that block is broken later, the device drops. [Check the mount for each model](https://github.com/thekimcreates/firealarms/wiki/Device-catalog).
 
 ## The Creative tab or a device is missing
 
@@ -30,6 +30,6 @@ Click a flat side of a full solid block for wall devices, or its underside for c
 
 ## Still stuck?
 
-[Search existing issues](https://github.com/thekimcreates/Fire-Alarms/issues) first. A useful report names the model, game and mod versions, which blocks you placed, and the first step that produced a different result. Remove personal information, server addresses and access tokens from any screenshots or logs.
+[Search existing issues](https://github.com/thekimcreates/firealarms/issues) first. A useful report names the model, game and mod versions, which blocks you placed, and the first step that produced a different result. Remove personal information, server addresses and access tokens from any screenshots or logs.
 
-[Report a bug](https://github.com/thekimcreates/Fire-Alarms/issues/new?template=01-bug.yml) · [Suggest a device or feature](https://github.com/thekimcreates/Fire-Alarms/issues/new?template=02-device.yml)
+[Report a bug](https://github.com/thekimcreates/firealarms/issues/new?template=01-bug.yml) · [Suggest a device or feature](https://github.com/thekimcreates/firealarms/issues/new?template=02-device.yml)
